@@ -28,7 +28,7 @@ const TOOLKIT = [
   "Claude Agent SDK",
 ];
 
-export const ABOUT_ME_ROLE = "Senior AI Engineer & AI Product Engineer";
+export const ABOUT_ME_ROLE = "Forward Deployed Engineer · Senior AI Engineer";
 
 export const ABOUT_ME: Person = {
   id: 0,
@@ -37,9 +37,9 @@ export const ABOUT_ME: Person = {
   description: (
     <div className="w-full space-y-3 text-foreground leading-relaxed">
       <p className="text-base">
-        Senior AI Engineer and AI Product Engineer with 5+ years of full-stack TypeScript and
-        Python experience, mostly at startups. I build LLM features end to end and ship them into
-        products people use. Based in Dubai.
+        Forward Deployed Engineer and Senior AI Engineer with 5+ years of full-stack TypeScript
+        and Python experience, mostly at startups. I work with clients to build LLM features end to
+        end and ship them into products people use. Based in Dubai.
       </p>
 
       <div className="grid gap-3 sm:grid-cols-2">
